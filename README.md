@@ -1,4 +1,8 @@
-# Desbloqueos
+# Cyber Agents
+
+Proyecto open source para investigar cómo los agentes de IA pueden aprender de las intervenciones humanas. [Lee la presentación de Cyber Agents y cómo colaborar](CYBER-AGENTS.md).
+
+## Desbloqueos · primer componente
 
 ¿Ya se resolvió el bloqueo o solo cambió algo? Verificador local de solo lectura para macOS. Compara señales del mismo control en una ventana de 30 minutos. No reintenta escrituras, no cierra tareas y no registra teclas ni tráfico privado.
 
